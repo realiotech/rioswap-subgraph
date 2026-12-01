@@ -19,14 +19,6 @@ export function handlePoolCreated(event: PoolCreated): void {
     return
   }
 
-  // only index pools where both tokens are on the allow-list
-  if (
-    !whitelistTokens.includes(event.params.token0.toHexString()) ||
-    !whitelistTokens.includes(event.params.token1.toHexString())
-  ) {
-    return
-  }
-
   // load factory
   let factory = Factory.load(factoryAddress.toHexString())
   if (factory === null) {
