@@ -1,5 +1,5 @@
 # Use an official Node.js runtime as the base image
-FROM node:lts-alpine
+FROM node:26.15.1-alpine
 RUN npm i -g npm@11.21.3
 
 # Set the working directory
